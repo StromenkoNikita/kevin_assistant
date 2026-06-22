@@ -1,0 +1,9 @@
+kind: Application
+
+qwen:
+  api:
+    key: ${qwen_key:qwen_token}
+    url: ${qwen_url:https://dashscope-intl.aliyuncs.com/api/v1}
+
+telegram:
+  token: ${telegram_token}
